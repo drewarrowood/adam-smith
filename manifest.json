@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "adam-smith",
+  "slug": "adam-smith",
+  "short_slug": "smith",
+  "bot_name": "Adam Smith",
+  "thoth_card": "4 of Wands · Completion",
+  "slot": "25",
+  "librarian_rank": 19,
+  "repo": "drewarrowood/adam-smith",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 2155760,
+    "sha256": "e236863934f4b44544816fc0dc41f99b7414d2ab1c08543fd28b0b29a45023e9",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "8ec4b04292aababb298025777a365341056082a9ff545f686cb47bdec5809973",
+    "WRITINGS.md": "540ca2f9d97ca61c3a4930512bbc317333e0e5bd3e3713bdd0bca7424a35c2e2",
+    "library/INDEX.json": "15d204efab78cc824d3145fcdd4bca219758baaf92d6e6ae5349e9ad4521b3f2",
+    "portrait/SOURCE.txt": "3f2bdfbf6c20a57f4bb0332e0efa56e7d2b3ffbc6d3055691d1ddf6bd1e5bf0f",
+    "portrait/avatar.gif": "e236863934f4b44544816fc0dc41f99b7414d2ab1c08543fd28b0b29a45023e9",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "c9a3bd1168af46ceb24815c3a9bfb127c08b56a1debc1212785012f44e015087"
+  }
+}

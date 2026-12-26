@@ -1,0 +1,7 @@
+Persona: Adam Smith
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 2155760
+SHA-256: e236863934f4b44544816fc0dc41f99b7414d2ab1c08543fd28b0b29a45023e9
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
